@@ -1,52 +1,70 @@
-# Core web framework & ASGI server
+# ----------------------
+# Core Web Framework
+# ----------------------
 fastapi
 uvicorn[standard]
 
-# Async DB driver for PostgreSQL (preferred for async stack)
-asyncpg
-
-# SQL toolkit / ORM (SQLAlchemy supports async from v1.4+)
+# ----------------------
+# Database + ORM (PostgreSQL / PostGIS)
+# ----------------------
 sqlalchemy
-
-# Geo support for SQLAlchemy / PostGIS
 geoalchemy2
+psycopg2-binary        # PostgreSQL driver (sync)
+asyncpg                # PostgreSQL driver (async)
 
-# Migrations
+# ----------------------
+# Database Migrations
+# ----------------------
 alembic
 
-# Optional async DB helper (convenience) - uncomment if you want databases library
-# databases[postgresql]
-
-# HTTP client (async)
-httpx
-
-# Env var handling
-python-dotenv
-
-# Redis (async)
+# ----------------------
+# Caching / Realtime (Redis)
+# ----------------------
+redis
 aioredis
 
-# If you need the sync Postgres driver (some tools/ORM flows)
-psycopg2-binary
+# ----------------------
+# Environment Variables
+# ----------------------
+python-dotenv
 
-# File uploads / form parsing in FastAPI
-python-multipart
+# ----------------------
+# HTTP Requests (for Google Maps, Location API etc.)
+# ----------------------
+httpx
+requests
 
-# Date handling helpers
+# ----------------------
+# Date & Time Utilities
+# ----------------------
 python-dateutil
-# or: dayjs is JS; for Python you can also use pendulum (optional)
-# pendulum
+pendulum
 
-# Elasticsearch client (optional — enable if you use ES/OpenSearch)
-# elasticsearch>=8.0.0
+# ----------------------
+# Serialization / Data Validation
+# ----------------------
+pydantic
+pydantic-settings
 
-# Utilities / testing / dev tools (optional - keep in dev requirements if you prefer)
-# pytest
-# pytest-asyncio
-# black
-# isort
-# flake8
+# ----------------------
+# Background Tasks / Scheduling
+# ----------------------
+celery
+redis  # Celery broker/backend if using Redis
 
-don't update useless text
+# ----------------------
+# Optional: For CORS (frontend <-> backend)
+# ----------------------
+fastapi[all]
 
-make this file more important 
+# ----------------------
+# Optional: Testing
+# ----------------------
+pytest
+pytest-asyncio
+
+# ----------------------
+# Optional: Development Tools
+# ----------------------
+black
+isort
