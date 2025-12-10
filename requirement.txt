@@ -1,0 +1,52 @@
+# Core web framework & ASGI server
+fastapi
+uvicorn[standard]
+
+# Async DB driver for PostgreSQL (preferred for async stack)
+asyncpg
+
+# SQL toolkit / ORM (SQLAlchemy supports async from v1.4+)
+sqlalchemy
+
+# Geo support for SQLAlchemy / PostGIS
+geoalchemy2
+
+# Migrations
+alembic
+
+# Optional async DB helper (convenience) - uncomment if you want databases library
+# databases[postgresql]
+
+# HTTP client (async)
+httpx
+
+# Env var handling
+python-dotenv
+
+# Redis (async)
+aioredis
+
+# If you need the sync Postgres driver (some tools/ORM flows)
+psycopg2-binary
+
+# File uploads / form parsing in FastAPI
+python-multipart
+
+# Date handling helpers
+python-dateutil
+# or: dayjs is JS; for Python you can also use pendulum (optional)
+# pendulum
+
+# Elasticsearch client (optional — enable if you use ES/OpenSearch)
+# elasticsearch>=8.0.0
+
+# Utilities / testing / dev tools (optional - keep in dev requirements if you prefer)
+# pytest
+# pytest-asyncio
+# black
+# isort
+# flake8
+
+don't update useless text
+
+make this file more important 
